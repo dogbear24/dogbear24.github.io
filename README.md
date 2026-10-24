@@ -1,4 +1,4 @@
-# Jason Yang — Portfolio
+# Jason Yang - Portfolio
 
 A static personal portfolio designed for GitHub Pages.
 
@@ -61,8 +61,8 @@ git push
 
 ## Main files
 
-- `index.html` — portfolio content
-- `styles.css` — layout and visual design
-- `script.js` — active navigation behavior
-- `assets/Jason_Yang_Resume.pdf` — downloadable resume
-- `assets/favicon.svg` — browser icon
+- `index.html` - portfolio content
+- `styles.css` - layout and visual design
+- `script.js` - active navigation behavior
+- `assets/Jason_Yang_Resume.pdf` - downloadable resume
+- `assets/favicon.svg` - browser icon
