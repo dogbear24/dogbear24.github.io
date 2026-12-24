@@ -262,10 +262,81 @@
         </div>
       </article>
 
+      <article class="feature-project" aria-labelledby="micromachine-title">
+        <div class="feature-copy">
+          <div class="project-meta">
+            <span>CSE 3903</span>
+            <span>Autumn 2026</span>
+          </div>
+
+          <h3 id="micromachine-title">MicroMachine Systems Software Toolchain</h3>
+
+          <p class="project-lead">
+            My team completed three collaborative course projects at The Ohio State University,
+            building a toolchain that turns MicroMachine assembly into executable programs
+            and runs them on a simulated CPU.
+          </p>
+
+          <div class="case-grid toolchain-projects">
+            <div>
+              <span class="case-label">PROJECT 1</span>
+              <h4>MicroMachine Simulator</h4>
+              <p>Loads a program into simulated memory and fetches, decodes, and executes machine instructions.</p>
+            </div>
+
+            <div>
+              <span class="case-label">PROJECT 2</span>
+              <h4>Two-Pass Assembler</h4>
+              <p>Builds symbol and literal tables in the first pass, then encodes instructions and emits object modules in the second.</p>
+            </div>
+
+            <div>
+              <span class="case-label">PROJECT 3</span>
+              <h4>Linking Loader</h4>
+              <p>Resolves external symbols across modules, relocates memory addresses, and writes a MicroMachine executable.</p>
+            </div>
+          </div>
+
+          <p class="toolchain-testing">
+            <strong>Testing.</strong> Assembled a three-module sample, linked it at a chosen load
+            address, and ran the resulting executable to a CPU halt. Linker test cases cover
+            undefined symbols, duplicate definitions, and invalid relocations.
+          </p>
+        </div>
+
+        <div class="product-frame toolchain-frame">
+          <figure class="product-browser toolchain-figure">
+            <figcaption class="case-label">TOOLCHAIN ARCHITECTURE</figcaption>
+            <ol class="toolchain-flow" role="list">
+              <li>
+                <span class="toolchain-transfer">Assembly source <span aria-hidden="true">&darr;</span></span>
+                <strong>Two-Pass Assembler</strong>
+              </li>
+              <li>
+                <span class="toolchain-transfer">Object modules <span aria-hidden="true">&darr;</span></span>
+                <strong>Linking Loader</strong>
+              </li>
+              <li>
+                <span class="toolchain-transfer">MicroMachine executable <span aria-hidden="true">&darr;</span></span>
+                <strong>MicroMachine Simulator</strong>
+              </li>
+            </ol>
+          </figure>
+
+          <div class="stack-strip">
+            <span>Java</span>
+            <span>Assembly</span>
+            <span>Git</span>
+            <span>Systems Programming</span>
+            <span>Computer Architecture</span>
+          </div>
+        </div>
+      </article>
+
       <article class="secondary-project">
         <div class="secondary-heading">
           <div>
-            <p class="project-number">PROJECT 02</p>
+            <p class="project-number">PROJECT 03</p>
             <h3>Pedestrian Flow & Heat Map Analytics</h3>
           </div>
           <a href="https://github.com/dogbear24/CameraDataAnalysis" target="_blank" rel="noreferrer">GitHub ↗</a>
