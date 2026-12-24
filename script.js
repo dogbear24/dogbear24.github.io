@@ -1,7 +1,7 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const navLinks = [...document.querySelectorAll(".main-nav a")];
-const sections = [...document.querySelectorAll("main section[id]")];
+const sections = [...document.querySelectorAll("main .section-block[id]")];
 
 function updateActiveLink() {
   const scrollPosition = window.scrollY + 150;
